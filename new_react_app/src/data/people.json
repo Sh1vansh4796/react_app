@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Shivansh Gilhotra",
+    "age": 28,
+    "dob": "1997-05-15",
+    "profession": "Software Engineer",
+    "city": "Bangalore"
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "age": 26,
+    "dob": "1999-08-22",
+    "profession": "Data Scientist",
+    "city": "Delhi"
+  },
+  {
+    "id": 3,
+    "name": "Rajesh Kumar",
+    "age": 32,
+    "dob": "1993-12-10",
+    "profession": "Product Manager",
+    "city": "Mumbai"
+  },
+  {
+    "id": 4,
+    "name": "Ananya Patel",
+    "age": 24,
+    "dob": "2001-03-18",
+    "profession": "UI Designer",
+    "city": "Pune"
+  },
+  {
+    "id": 5,
+    "name": "Arjun Verma",
+    "age": 30,
+    "dob": "1995-07-25",
+    "profession": "DevOps Engineer",
+    "city": "Hyderabad"
+  }
+]
